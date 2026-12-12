@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeCraft | Handmade Jewellery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">LuxeCraft<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="cart">
+                🛍️ Cart: <span id="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">HANDCRAFTED WITH LOVE</p>
+            <h1>Jewellery That Tells Your Story</h1>
+            <p>
+                Discover beautiful handmade jewellery,
+                designed with creativity, passion and elegance.
+            </p>
+            <a href="#collection" class="btn">Explore Collection</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div>
+            <p class="tagline">OUR STORY</p>
+            <h2>Made By Hands, Inspired By Heart</h2>
+            <p>
+                Every jewellery piece is carefully handcrafted
+                with love and attention to detail. We believe
+                every woman deserves something unique.
+            </p>
+        </div>
+    </section>
+
+    <!-- Collection -->
+    <section class="collection" id="collection">
+        <p class="tagline">OUR COLLECTION</p>
+        <h2>Explore Our Beautiful Pieces</h2>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search jewellery..."
+        >
+
+        <div class="products" id="product-list">
+
+            <div class="product-card" data-name="Pearl Necklace">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600" alt="Pearl Necklace">
+                <h3>Pearl Necklace</h3>
+                <p>₹899</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-name="Golden Earrings">
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600" alt="Golden Earrings">
+                <h3>Golden Earrings</h3>
+                <p>₹599</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-name="Handmade Bracelet">
+                <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=600" alt="Handmade Bracelet">
+                <h3>Handmade Bracelet</h3>
+                <p>₹399</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-name="Designer Ring">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600" alt="Designer Ring">
+                <h3>Designer Ring</h3>
+                <p>₹499</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <p class="tagline">GET IN TOUCH</p>
+        <h2>Let's Connect!</h2>
+        <p>Want a customised handmade jewellery piece?</p>
+        <a href="https://wa.me/91XXXXXXXXXX" class="btn">
+            Contact on WhatsApp
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>LuxeCraft.</h2>
+        <p>Handmade with Love ❤️</p>
+        <p>© 2026 LuxeCraft Jewellery. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
